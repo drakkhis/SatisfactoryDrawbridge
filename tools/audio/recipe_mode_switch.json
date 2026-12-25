@@ -1,0 +1,21 @@
+{
+  "profile": "warm_industrial_switch",
+  "max_duration_s": 0.45,
+  "layers": [
+    {
+      "file": "/mnt/Workspace/Antigravity/SatisfactoryDrawbridge/assets/audio/raw/candidates/switch_moss_01.wav",
+      "semitones": -3.5,
+      "highpass_hz": 55.0,
+      "lowpass_hz": 2400.0,
+      "gain_db": 0.0
+    },
+    {
+      "synth": "sub_thump",
+      "duration_s": 0.14,
+      "start_hz": 120.0,
+      "end_hz": 58.0,
+      "punch_click": false,
+      "gain_db": -12.0
+    }
+  ]
+}

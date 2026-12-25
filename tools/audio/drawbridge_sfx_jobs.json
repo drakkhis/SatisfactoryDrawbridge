@@ -1,0 +1,20 @@
+[
+  {
+    "prompt": "Deep low frequency heavy cast iron bridge reduction gears and muffled hydraulic actuator moving slowly, warm dull bass mechanical rumble of thick greased steel counterweight drum turning smoothly, low pitched industrial machinery movement, dry close factory foley, no whine, no squeal, no screeching, no metal scraping, no music",
+    "duration": 2.0,
+    "steps": 60,
+    "cfg_scale": 4.5,
+    "variants": 3,
+    "seed": 6201,
+    "out": "/mnt/Workspace/Antigravity/SatisfactoryDrawbridge/assets/audio/raw/candidates/hoist_moss.wav"
+  },
+  {
+    "prompt": "Chunky low pitched heavy industrial breaker lever switch clunking firmly into place, solid dull cast iron mechanical toggle latch thud, warm muted factory control switch click, dry close foley, no chime, no beep, no high pitched ring, no music",
+    "duration": 0.7,
+    "steps": 60,
+    "cfg_scale": 4.5,
+    "variants": 3,
+    "seed": 6301,
+    "out": "/mnt/Workspace/Antigravity/SatisfactoryDrawbridge/assets/audio/raw/candidates/switch_moss.wav"
+  }
+]

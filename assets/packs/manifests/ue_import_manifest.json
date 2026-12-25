@@ -1,0 +1,442 @@
+{
+  "mod_name": "SatisfactoryDrawbridge",
+  "mount_point": "/SatisfactoryDrawbridge",
+  "shared_macro_texture": "assets/textures/ue_ready/MacroVariation_Linear.png",
+  "materials": [
+    {
+      "name": "M_SDB_FicsitSteel",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "texture_folder": "/SatisfactoryDrawbridge/Materials/Textures/FicsitSteel",
+      "base_color": "assets/textures/ue_ready/T_SDB_FicsitSteel_BC.png",
+      "normal_dx": "assets/textures/ue_ready/T_SDB_FicsitSteel_N.png",
+      "orm": "assets/textures/ue_ready/T_SDB_FicsitSteel_ORM.png",
+      "anti_tiling": {
+        "MacroScaleA": 0.0011,
+        "MacroScaleB": 0.0029,
+        "MacroColorStrength": 0.06,
+        "MacroRoughnessStrength": 0.08,
+        "RoughnessMin": 0.24,
+        "RoughnessMax": 0.72,
+        "FarRoughness": 0.48,
+        "DistanceBlendStart": 2500.0,
+        "DistanceBlendRange": 5500.0,
+        "DistanceRoughnessBlend": 0.25,
+        "DistanceNormalFade": 0.20
+      },
+      "customization": {
+        "PaintChannel": 1.0,
+        "PaintTintStrength": 0.80,
+        "PaintNeutralLuma": 0.62,
+        "PaintFinishInfluence": 0.85
+      }
+    },
+    {
+      "name": "M_SDB_DarkStructuralSteel",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "texture_folder": "/SatisfactoryDrawbridge/Materials/Textures/DarkStructuralSteel",
+      "base_color": "assets/textures/ue_ready/T_SDB_DarkStructuralSteel_BC.png",
+      "normal_dx": "assets/textures/ue_ready/T_SDB_DarkStructuralSteel_N.png",
+      "orm": "assets/textures/ue_ready/T_SDB_DarkStructuralSteel_ORM.png",
+      "anti_tiling": {
+        "MacroScaleA": 0.0014,
+        "MacroScaleB": 0.0037,
+        "MacroColorStrength": 0.05,
+        "MacroRoughnessStrength": 0.07,
+        "RoughnessMin": 0.20,
+        "RoughnessMax": 0.65,
+        "FarRoughness": 0.45,
+        "DistanceBlendStart": 3000.0,
+        "DistanceBlendRange": 6000.0,
+        "DistanceRoughnessBlend": 0.22,
+        "DistanceNormalFade": 0.18
+      },
+      "customization": {
+        "PaintChannel": 2.0,
+        "PaintTintStrength": 0.45,
+        "PaintNeutralLuma": 0.25,
+        "PaintFinishInfluence": 0.60
+      }
+    },
+    {
+      "name": "M_SDB_GripMetalDeck",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "texture_folder": "/SatisfactoryDrawbridge/Materials/Textures/GripMetalDeck",
+      "base_color": "assets/textures/ue_ready/T_SDB_GripMetalDeck_BC.png",
+      "normal_dx": "assets/textures/ue_ready/T_SDB_GripMetalDeck_N.png",
+      "orm": "assets/textures/ue_ready/T_SDB_GripMetalDeck_ORM.png",
+      "anti_tiling": {
+        "MacroScaleA": 0.00095,
+        "MacroScaleB": 0.0024,
+        "MacroColorStrength": 0.08,
+        "MacroRoughnessStrength": 0.10,
+        "RoughnessMin": 0.22,
+        "RoughnessMax": 0.70,
+        "FarRoughness": 0.50,
+        "DistanceBlendStart": 2400.0,
+        "DistanceBlendRange": 5000.0,
+        "DistanceRoughnessBlend": 0.30,
+        "DistanceNormalFade": 0.25
+      },
+      "customization": {
+        "PaintChannel": 2.0,
+        "PaintTintStrength": 0.35,
+        "PaintNeutralLuma": 0.34,
+        "PaintFinishInfluence": 0.50
+      }
+    },
+    {
+      "name": "M_SDB_AsphaltRoad",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "texture_folder": "/SatisfactoryDrawbridge/Materials/Textures/AsphaltRoad",
+      "base_color": "assets/textures/ue_ready/T_SDB_AsphaltRoad_BC.png",
+      "normal_dx": "assets/textures/ue_ready/T_SDB_AsphaltRoad_N.png",
+      "orm": "assets/textures/ue_ready/T_SDB_AsphaltRoad_ORM.png",
+      "anti_tiling": {
+        "MacroScaleA": 0.00072,
+        "MacroScaleB": 0.00192,
+        "MacroColorStrength": 0.11,
+        "MacroRoughnessStrength": 0.12,
+        "RoughnessMin": 0.66,
+        "RoughnessMax": 0.96,
+        "FarRoughness": 0.85,
+        "DistanceBlendStart": 2000.0,
+        "DistanceBlendRange": 5000.0,
+        "DistanceRoughnessBlend": 0.40,
+        "DistanceNormalFade": 0.30
+      },
+      "customization": {
+        "PaintChannel": 1.0,
+        "PaintTintStrength": 0.20,
+        "PaintNeutralLuma": 0.19,
+        "PaintFinishInfluence": 0.25
+      }
+    },
+    {
+      "name": "M_SDB_FicsitConcrete",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "texture_folder": "/SatisfactoryDrawbridge/Materials/Textures/FicsitConcrete",
+      "base_color": "assets/textures/ue_ready/T_SDB_FicsitConcrete_BC.png",
+      "normal_dx": "assets/textures/ue_ready/T_SDB_FicsitConcrete_N.png",
+      "orm": "assets/textures/ue_ready/T_SDB_FicsitConcrete_ORM.png",
+      "anti_tiling": {
+        "MacroScaleA": 0.00078,
+        "MacroScaleB": 0.00205,
+        "MacroColorStrength": 0.10,
+        "MacroRoughnessStrength": 0.12,
+        "RoughnessMin": 0.62,
+        "RoughnessMax": 0.95,
+        "FarRoughness": 0.82,
+        "DistanceBlendStart": 2000.0,
+        "DistanceBlendRange": 5000.0,
+        "DistanceRoughnessBlend": 0.40,
+        "DistanceNormalFade": 0.30
+      },
+      "customization": {
+        "PaintChannel": 1.0,
+        "PaintTintStrength": 0.78,
+        "PaintNeutralLuma": 0.61,
+        "PaintFinishInfluence": 0.75
+      }
+    },
+    {
+      "name": "M_SDB_HazardStripes",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "texture_folder": "/SatisfactoryDrawbridge/Materials/Textures/HazardStripes",
+      "base_color": "assets/textures/ue_ready/T_SDB_HazardStripes_BC.png",
+      "normal_dx": "assets/textures/ue_ready/T_SDB_HazardStripes_N.png",
+      "orm": "assets/textures/ue_ready/T_SDB_HazardStripes_ORM.png",
+      "anti_tiling": {
+        "MacroScaleA": 0.0014,
+        "MacroScaleB": 0.0036,
+        "MacroColorStrength": 0.04,
+        "MacroRoughnessStrength": 0.06,
+        "RoughnessMin": 0.30,
+        "RoughnessMax": 0.70,
+        "FarRoughness": 0.52,
+        "DistanceBlendStart": 3000.0,
+        "DistanceBlendRange": 6000.0,
+        "DistanceRoughnessBlend": 0.20,
+        "DistanceNormalFade": 0.15
+      },
+      "customization": {
+        "PaintChannel": 0.0,
+        "PaintTintStrength": 0.0,
+        "PaintNeutralLuma": 0.50,
+        "PaintFinishInfluence": 0.0
+      }
+    },
+    {
+      "name": "M_SDB_SteelWireRope",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "texture_folder": "/SatisfactoryDrawbridge/Materials/Textures/SteelWireRope",
+      "base_color": "assets/textures/ue_ready/T_SDB_SteelWireRope_BC.png",
+      "normal_dx": "assets/textures/ue_ready/T_SDB_SteelWireRope_N.png",
+      "orm": "assets/textures/ue_ready/T_SDB_SteelWireRope_ORM.png",
+      "anti_tiling": {
+        "MacroScaleA": 0.0020,
+        "MacroScaleB": 0.0045,
+        "MacroColorStrength": 0.04,
+        "MacroRoughnessStrength": 0.05,
+        "RoughnessMin": 0.22,
+        "RoughnessMax": 0.60,
+        "FarRoughness": 0.42,
+        "DistanceBlendStart": 3000.0,
+        "DistanceBlendRange": 6000.0,
+        "DistanceRoughnessBlend": 0.20,
+        "DistanceNormalFade": 0.20
+      },
+      "customization": {
+        "PaintChannel": 0.0,
+        "PaintTintStrength": 0.0,
+        "PaintNeutralLuma": 0.48,
+        "PaintFinishInfluence": 0.0
+      }
+    },
+    {
+      "name": "M_SDB_StatusBeacon",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "emissive_color": [1.0, 0.58, 0.08],
+      "emissive_strength": 7.5
+    }
+  ],
+  "material_instances": [
+    {
+      "name": "MI_SDB_Beacon_Auto",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "parent": "/SatisfactoryDrawbridge/Materials/M_SDB_StatusBeacon",
+      "scalars": {
+        "Roughness": 0.20,
+        "EmissiveStrength": 7.5
+      },
+      "vectors": {
+        "BaseColor": [0.14, 0.08, 0.02, 1.0],
+        "EmissiveColor": [1.0, 0.58, 0.08, 1.0]
+      }
+    },
+    {
+      "name": "MI_SDB_Beacon_Open",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "parent": "/SatisfactoryDrawbridge/Materials/M_SDB_StatusBeacon",
+      "scalars": {
+        "Roughness": 0.20,
+        "EmissiveStrength": 8.0
+      },
+      "vectors": {
+        "BaseColor": [0.02, 0.14, 0.05, 1.0],
+        "EmissiveColor": [0.12, 0.96, 0.36, 1.0]
+      }
+    },
+    {
+      "name": "MI_SDB_Beacon_Closed",
+      "dest_folder": "/SatisfactoryDrawbridge/Materials",
+      "parent": "/SatisfactoryDrawbridge/Materials/M_SDB_StatusBeacon",
+      "scalars": {
+        "Roughness": 0.20,
+        "EmissiveStrength": 8.5
+      },
+      "vectors": {
+        "BaseColor": [0.16, 0.02, 0.02, 1.0],
+        "EmissiveColor": [1.0, 0.14, 0.10, 1.0]
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "SM_SDB_Drawbridge_Steel_Frame",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_Drawbridge_Steel_Frame.fbx",
+      "scale": 1.0,
+      "lod_group": "Architecture",
+      "lightmap_res": 128,
+      "materials": {
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_GripMetalDeck": "/SatisfactoryDrawbridge/Materials/M_SDB_GripMetalDeck",
+        "M_SDB_HazardStripes": "/SatisfactoryDrawbridge/Materials/M_SDB_HazardStripes",
+        "M_SDB_StatusBeacon": "/SatisfactoryDrawbridge/Materials/M_SDB_StatusBeacon"
+      }
+    },
+    {
+      "name": "SM_SDB_Drawbridge_Steel_Leaf",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_Drawbridge_Steel_Leaf.fbx",
+      "scale": 1.0,
+      "lod_group": "Architecture",
+      "lightmap_res": 128,
+      "materials": {
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_GripMetalDeck": "/SatisfactoryDrawbridge/Materials/M_SDB_GripMetalDeck",
+        "M_SDB_HazardStripes": "/SatisfactoryDrawbridge/Materials/M_SDB_HazardStripes"
+      }
+    },
+    {
+      "name": "SM_SDB_Drawbridge_Asphalt_Frame",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_Drawbridge_Asphalt_Frame.fbx",
+      "scale": 1.0,
+      "lod_group": "Architecture",
+      "lightmap_res": 128,
+      "materials": {
+        "M_SDB_FicsitConcrete": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitConcrete",
+        "M_SDB_AsphaltRoad": "/SatisfactoryDrawbridge/Materials/M_SDB_AsphaltRoad",
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_HazardStripes": "/SatisfactoryDrawbridge/Materials/M_SDB_HazardStripes",
+        "M_SDB_StatusBeacon": "/SatisfactoryDrawbridge/Materials/M_SDB_StatusBeacon"
+      }
+    },
+    {
+      "name": "SM_SDB_Drawbridge_Asphalt_Leaf",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_Drawbridge_Asphalt_Leaf.fbx",
+      "scale": 1.0,
+      "lod_group": "Architecture",
+      "lightmap_res": 128,
+      "materials": {
+        "M_SDB_AsphaltRoad": "/SatisfactoryDrawbridge/Materials/M_SDB_AsphaltRoad",
+        "M_SDB_FicsitConcrete": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitConcrete",
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_HazardStripes": "/SatisfactoryDrawbridge/Materials/M_SDB_HazardStripes"
+      }
+    },
+    {
+      "name": "SM_SDB_VehicleDrawbridge_HoistDrum",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_VehicleDrawbridge_HoistDrum.fbx",
+      "scale": 1.0,
+      "lod_group": "SmallProp",
+      "lightmap_res": 64,
+      "materials": {
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_SteelWireRope": "/SatisfactoryDrawbridge/Materials/M_SDB_SteelWireRope"
+      }
+    },
+    {
+      "name": "SM_SDB_VehicleDrawbridge_Cable",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_VehicleDrawbridge_Cable.fbx",
+      "scale": 1.0,
+      "lod_group": "SmallProp",
+      "lightmap_res": 64,
+      "materials": {
+        "M_SDB_SteelWireRope": "/SatisfactoryDrawbridge/Materials/M_SDB_SteelWireRope",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel"
+      }
+    },
+    {
+      "name": "SM_SDB_RailDrawbridge_Frame",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_RailDrawbridge_Frame.fbx",
+      "scale": 1.0,
+      "lod_group": "Architecture",
+      "lightmap_res": 128,
+      "materials": {
+        "M_SDB_FicsitConcrete": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitConcrete",
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_GripMetalDeck": "/SatisfactoryDrawbridge/Materials/M_SDB_GripMetalDeck",
+        "M_SDB_HazardStripes": "/SatisfactoryDrawbridge/Materials/M_SDB_HazardStripes",
+        "M_SDB_StatusBeacon": "/SatisfactoryDrawbridge/Materials/M_SDB_StatusBeacon"
+      }
+    },
+    {
+      "name": "SM_SDB_RailDrawbridge_Leaf",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_RailDrawbridge_Leaf.fbx",
+      "scale": 1.0,
+      "lod_group": "Architecture",
+      "lightmap_res": 128,
+      "materials": {
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_GripMetalDeck": "/SatisfactoryDrawbridge/Materials/M_SDB_GripMetalDeck",
+        "M_SDB_HazardStripes": "/SatisfactoryDrawbridge/Materials/M_SDB_HazardStripes"
+      }
+    },
+    {
+      "name": "SM_SDB_RailDrawbridge_HoistDrum",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_RailDrawbridge_HoistDrum.fbx",
+      "scale": 1.0,
+      "lod_group": "SmallProp",
+      "lightmap_res": 64,
+      "materials": {
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_SteelWireRope": "/SatisfactoryDrawbridge/Materials/M_SDB_SteelWireRope"
+      }
+    },
+    {
+      "name": "SM_SDB_RailDrawbridge_Cable",
+      "dest_folder": "/SatisfactoryDrawbridge/Meshes",
+      "fbx": "assets/exports/meshes/SM_SDB_RailDrawbridge_Cable.fbx",
+      "scale": 1.0,
+      "lod_group": "SmallProp",
+      "lightmap_res": 64,
+      "materials": {
+        "M_SDB_SteelWireRope": "/SatisfactoryDrawbridge/Materials/M_SDB_SteelWireRope",
+        "M_SDB_DarkStructuralSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_DarkStructuralSteel",
+        "M_SDB_FicsitSteel": "/SatisfactoryDrawbridge/Materials/M_SDB_FicsitSteel"
+      }
+    }
+  ],
+  "icons": [
+    {
+      "name": "T_Icon_SteelDrawbridge_512",
+      "dest_folder": "/SatisfactoryDrawbridge/UI/Icons",
+      "file": "assets/exports/icons/T_Icon_SteelDrawbridge_512.png"
+    },
+    {
+      "name": "T_Icon_SteelDrawbridge_256",
+      "dest_folder": "/SatisfactoryDrawbridge/UI/Icons",
+      "file": "assets/exports/icons/T_Icon_SteelDrawbridge_256.png"
+    },
+    {
+      "name": "T_Icon_AsphaltDrawbridge_512",
+      "dest_folder": "/SatisfactoryDrawbridge/UI/Icons",
+      "file": "assets/exports/icons/T_Icon_AsphaltDrawbridge_512.png"
+    },
+    {
+      "name": "T_Icon_AsphaltDrawbridge_256",
+      "dest_folder": "/SatisfactoryDrawbridge/UI/Icons",
+      "file": "assets/exports/icons/T_Icon_AsphaltDrawbridge_256.png"
+    },
+    {
+      "name": "T_Icon_RailDrawbridge_512",
+      "dest_folder": "/SatisfactoryDrawbridge/UI/Icons",
+      "file": "assets/exports/icons/T_Icon_RailDrawbridge_512.png"
+    },
+    {
+      "name": "T_Icon_RailDrawbridge_256",
+      "dest_folder": "/SatisfactoryDrawbridge/UI/Icons",
+      "file": "assets/exports/icons/T_Icon_RailDrawbridge_256.png"
+    }
+  ],
+  "sound_waves": [
+    {
+      "name": "SW_SDB_HoistMove_01",
+      "dest_folder": "/SatisfactoryDrawbridge/Audio",
+      "wav": "assets/audio/sfx_mastered/SW_SDB_HoistMove_01.wav"
+    },
+    {
+      "name": "SW_SDB_DeckLock_01",
+      "dest_folder": "/SatisfactoryDrawbridge/Audio",
+      "wav": "assets/audio/sfx_mastered/SW_SDB_DeckLock_01.wav"
+    },
+    {
+      "name": "SW_SDB_ModeSwitch_01",
+      "dest_folder": "/SatisfactoryDrawbridge/Audio",
+      "wav": "assets/audio/sfx_mastered/SW_SDB_ModeSwitch_01.wav"
+    }
+  ],
+  "save_dirs": [
+    "/SatisfactoryDrawbridge/Materials",
+    "/SatisfactoryDrawbridge/Meshes",
+    "/SatisfactoryDrawbridge/UI/Icons",
+    "/SatisfactoryDrawbridge/Audio"
+  ]
+}
