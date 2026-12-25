@@ -190,22 +190,11 @@ def _build_steel_frame(mats: dict[str, bpy.types.Material], col: bpy.types.Colle
     for ly in (-2.20, -1.10, 1.10, 2.20):
         parts.append(dc.part(f"SF_LintelRib_{ly:+.1f}", dc.bm_box((-7.40, ly, 6.46), (0.78, 0.12, 0.48)), dark, col, 0.005))
 
-    # 4. Far-Bank Steel Landing Abutment (X=[+7.76..+8.00], Y=[-4..4], Z=[-0.50..+0.50])
-    parts.append(dc.part("SF_FarBase", dc.bm_box((7.88, 0.0, -0.14), (0.24, 8.00, 0.72)), dark, col, 0.010))
-    parts.append(dc.part("SF_FarDeck", dc.bm_box((7.88, 0.0, 0.36), (0.24, 8.00, 0.28)), grip, col, 0.010))
-    parts.append(dc.part("SF_FarStriker", dc.bm_box((7.79, 0.0, 0.485), (0.08, 6.84, 0.04)), hazard, col, 0.004))
-    for side in (-1.0, 1.0):
-        s = "L" if side < 0 else "R"
-        by = side * 3.74
-        parts.append(dc.part(f"SF_Bollard_{s}", dc.bm_box((7.82, by, 0.96), (0.34, 0.36, 0.92)), steel, col, 0.012))
-        parts.append(dc.part(f"SF_BollardBand_{s}", dc.bm_box((7.82, by, 1.18), (0.38, 0.40, 0.16)), hazard, col, 0.005))
-        parts.append(dc.part(f"SF_BollardCap_{s}", dc.bm_box((7.82, by, 1.46), (0.30, 0.32, 0.08)), dark, col, 0.006))
-
     return parts
 
 
 def _build_steel_leaf(mats: dict[str, bpy.types.Material], col: bpy.types.Collection) -> list[bpy.types.Object]:
-    """SM_SDB_Drawbridge_Steel_Leaf: Origin at hinge (-7.10, 0, +0.15). X=[0..14.86], |Y|<=3.36, Z=[-0.52..+0.50]."""
+    """SM_SDB_Drawbridge_Steel_Leaf: Origin at hinge (-7.10, 0, +0.15). X=[0..15.08], |Y|<=3.36, Z=[-0.52..+0.50]."""
     steel = mats["M_SDB_FicsitSteel"]
     dark = mats["M_SDB_DarkStructuralSteel"]
     grip = mats["M_SDB_GripMetalDeck"]
@@ -213,7 +202,7 @@ def _build_steel_leaf(mats: dict[str, bpy.types.Material], col: bpy.types.Collec
     parts: list[bpy.types.Object] = []
 
     # 1. Flush FICSIT Grip-Metal Roadway Deck Panels (top Z_leaf = +0.35 -> Actor Z = +0.50 m!)
-    bay_len = 14.86 / 6.0
+    bay_len = 15.08 / 6.0
     for i in range(6):
         cx = (i + 0.5) * bay_len
         parts.append(dc.part(f"SL_DeckBay_{i}", dc.bm_box((cx, 0.0, 0.17), (bay_len - 0.03, 6.46, 0.36)), grip, col, 0.012))
@@ -225,22 +214,22 @@ def _build_steel_leaf(mats: dict[str, bpy.types.Material], col: bpy.types.Collec
     for side in (-1.0, 1.0):
         s = "L" if side < 0 else "R"
         cy = side * 3.24
-        parts.append(dc.part(f"SL_SideGirder_{s}", dc.bm_box((7.43, cy, 0.04), (14.86, 0.24, 0.72)), steel, col, 0.012))
-        parts.append(dc.part(f"SL_CurbCap_{s}", dc.bm_box((7.43, cy, 0.43), (14.82, 0.22, 0.10)), dark, col, 0.008))
+        parts.append(dc.part(f"SL_SideGirder_{s}", dc.bm_box((7.54, cy, 0.04), (15.08, 0.24, 0.72)), steel, col, 0.012))
+        parts.append(dc.part(f"SL_CurbCap_{s}", dc.bm_box((7.54, cy, 0.43), (15.04, 0.22, 0.10)), dark, col, 0.008))
         # Yellow-black hazard bumper inserts near both ends of curb
-        for hx in (1.20, 13.65):
+        for hx in (1.20, 13.85):
             parts.append(dc.part(f"SL_CurbHaz_{s}_{hx:.1f}", dc.bm_box((hx, cy - side * 0.125, 0.42), (1.80, 0.03, 0.14)), hazard, col, 0.003))
-        for bx in (0.80, 3.00, 5.20, 7.10, 9.40, 11.80, 14.10):
+        for bx in (0.80, 3.00, 5.20, 7.10, 9.50, 11.90, 14.30):
             parts.append(dc.part(f"SL_Rib_{s}_{bx:.1f}", dc.bm_box((bx, cy, 0.10), (0.14, 0.28, 0.62)), dark, col, 0.005))
 
     # 3. Heavy Structural Steel Underside Chassis (reads like a FICSIT industrial blast door when raised!)
-    parts.append(dc.part("SL_UnderPlate", dc.bm_box((7.43, 0.0, -0.06), (14.64, 6.26, 0.12)), steel, col, 0.008))
+    parts.append(dc.part("SL_UnderPlate", dc.bm_box((7.54, 0.0, -0.06), (14.86, 6.26, 0.12)), steel, col, 0.008))
     for sy in (-2.55, -0.85, 0.85, 2.55):
-        parts.append(dc.part(f"SL_Stringer_{sy:+.2f}", dc.bm_box((7.43, sy, -0.28), (14.70, 0.28, 0.42)), dark, col, 0.008))
-    for jx in (0.50, 2.95, 5.40, 7.85, 10.30, 12.75, 14.35):
+        parts.append(dc.part(f"SL_Stringer_{sy:+.2f}", dc.bm_box((7.54, sy, -0.28), (14.92, 0.28, 0.42)), dark, col, 0.008))
+    for jx in (0.50, 2.95, 5.40, 7.85, 10.30, 12.75, 14.55):
         parts.append(dc.part(f"SL_CrossBeam_{jx:.2f}", dc.bm_box((jx, 0.0, -0.26), (0.26, 6.46, 0.36)), dark, col, 0.008))
     # Central FICSIT industrial caution stencil plate on underside
-    parts.append(dc.part("SL_UnderHazard", dc.bm_box((7.43, 0.0, -0.46), (1.80, 3.60, 0.05)), hazard, col, 0.005))
+    parts.append(dc.part("SL_UnderHazard", dc.bm_box((7.54, 0.0, -0.46), (1.80, 3.60, 0.05)), hazard, col, 0.005))
 
     # 4. Heavy Hinge Barrels & Structural Arms at X=0
     for idx, hy in enumerate((-2.80, -1.40, 0.0, 1.40, 2.80)):
@@ -255,8 +244,8 @@ def _build_steel_leaf(mats: dict[str, bpy.types.Material], col: bpy.types.Collec
         parts.append(dc.part(f"SL_ClevisEye_{s}", dc.bm_tube_ring((LEAF_CABLE_X, ay, LEAF_CABLE_Z + 0.05), 0.17, 0.10, 0.10, 14, "Y"), steel, col, 0.0))
         parts.append(dc.part(f"SL_ClevisPin_{s}", dc.bm_cylinder((LEAF_CABLE_X, ay, LEAF_CABLE_Z + 0.05), 0.065, 0.26, 10, "Y"), dark, col, 0.0))
 
-    # 6. Far-End Beveled Hazard Nose Striker Lip
-    parts.append(dc.part("SL_FarLip", dc.bm_box((14.87, 0.0, 0.32), (0.14, 6.68, 0.08)), hazard, col, 0.006))
+    # 6. Far-End Beveled Hazard Nose Striker Lip (max X=15.08m -> Actor X=+7.98m, crisp 4cm paired seam)
+    parts.append(dc.part("SL_FarLip", dc.bm_box((15.01, 0.0, 0.32), (0.14, 6.68, 0.08)), hazard, col, 0.006))
     return parts
 
 
@@ -322,17 +311,6 @@ def _build_asphalt_frame(mats: dict[str, bpy.types.Material], col: bpy.types.Col
         s = "L" if side < 0 else "R"
         parts.append(dc.part(f"AF_Haunch_{s}", dc.bm_beam((-7.38, side * 3.44, 5.60), (-7.38, side * 2.72, 6.26), 0.36, 0.30), concrete, col, 0.012))
 
-    # 4. Far-Bank Concrete & Asphalt Landing Abutment (X=[+7.76..+8.00])
-    parts.append(dc.part("AF_FarConcrete", dc.bm_box((7.88, 0.0, -0.15), (0.24, 8.00, 0.70)), concrete, col, 0.010))
-    parts.append(dc.part("AF_FarAsphalt", dc.bm_box((7.88, 0.0, 0.35), (0.24, 6.88, 0.30)), asphalt, col, 0.010))
-    parts.append(dc.part("AF_FarStriker", dc.bm_box((7.78, 0.0, 0.485), (0.08, 6.84, 0.04)), dark, col, 0.004))
-    for side in (-1.0, 1.0):
-        s = "L" if side < 0 else "R"
-        by = side * 3.72
-        parts.append(dc.part(f"AF_FarPier_{s}", dc.bm_box((7.82, by, 0.98), (0.36, 0.48, 0.96)), concrete, col, 0.014))
-        parts.append(dc.part(f"AF_FarCap_{s}", dc.bm_box((7.82, by, 1.50), (0.40, 0.52, 0.10)), dark, col, 0.008))
-        parts.append(dc.part(f"AF_FarHaz_{s}", dc.bm_box((7.63, by, 1.08), (0.04, 0.38, 0.44)), hazard, col, 0.004))
-
     return parts
 
 
@@ -346,7 +324,7 @@ def _build_asphalt_leaf(mats: dict[str, bpy.types.Material], col: bpy.types.Coll
     parts: list[bpy.types.Object] = []
 
     # 1. Asphalt Roadway Slab Bays (top Z_leaf = +0.35 -> Actor Z = +0.50 m!)
-    bay_len = 14.86 / 5.0
+    bay_len = 15.08 / 5.0
     for i in range(5):
         cx = (i + 0.5) * bay_len
         parts.append(dc.part(f"AL_AsphaltSlab_{i}", dc.bm_box((cx, 0.0, 0.17), (bay_len - 0.04, 6.24, 0.36)), asphalt, col, 0.012))
@@ -358,19 +336,19 @@ def _build_asphalt_leaf(mats: dict[str, bpy.types.Material], col: bpy.types.Coll
     for side in (-1.0, 1.0):
         s = "L" if side < 0 else "R"
         cy = side * 3.23
-        parts.append(dc.part(f"AL_SideGirder_{s}", dc.bm_box((7.43, cy, -0.04), (14.86, 0.26, 0.68)), dark, col, 0.010))
-        parts.append(dc.part(f"AL_RoadCurb_{s}", dc.bm_box((7.43, cy, 0.40), (14.74, 0.24, 0.20)), concrete, col, 0.012))
-        for bx in (0.85, 3.10, 5.30, 7.10, 9.50, 11.90, 14.10):
+        parts.append(dc.part(f"AL_SideGirder_{s}", dc.bm_box((7.54, cy, -0.04), (15.08, 0.26, 0.68)), dark, col, 0.010))
+        parts.append(dc.part(f"AL_RoadCurb_{s}", dc.bm_box((7.54, cy, 0.40), (14.96, 0.24, 0.20)), concrete, col, 0.012))
+        for bx in (0.85, 3.10, 5.30, 7.10, 9.50, 11.90, 14.30):
             parts.append(dc.part(f"AL_CurbClamp_{s}_{bx:.1f}", dc.bm_box((bx, cy, 0.41), (0.14, 0.28, 0.23)), dark, col, 0.005))
-        parts.append(dc.part(f"AL_CurbHaz_{s}", dc.bm_box((13.90, cy - side * 0.125, 0.40), (1.30, 0.03, 0.14)), hazard, col, 0.003))
+        parts.append(dc.part(f"AL_CurbHaz_{s}", dc.bm_box((14.12, cy - side * 0.125, 0.40), (1.30, 0.03, 0.14)), hazard, col, 0.003))
 
     # 3. Structural Steel Underside Chassis
-    parts.append(dc.part("AL_UnderPlate", dc.bm_box((7.43, 0.0, -0.08), (14.64, 6.26, 0.14)), steel, col, 0.008))
+    parts.append(dc.part("AL_UnderPlate", dc.bm_box((7.54, 0.0, -0.08), (14.86, 6.26, 0.14)), steel, col, 0.008))
     for sy in (-2.55, -0.85, 0.85, 2.55):
-        parts.append(dc.part(f"AL_Beam_{sy:+.2f}", dc.bm_box((7.43, sy, -0.30), (14.70, 0.28, 0.40)), dark, col, 0.008))
-    for jx in (0.50, 2.95, 5.40, 7.85, 10.30, 12.75, 14.35):
+        parts.append(dc.part(f"AL_Beam_{sy:+.2f}", dc.bm_box((7.54, sy, -0.30), (14.92, 0.28, 0.40)), dark, col, 0.008))
+    for jx in (0.50, 2.95, 5.40, 7.85, 10.30, 12.75, 14.55):
         parts.append(dc.part(f"AL_CrossGirder_{jx:.2f}", dc.bm_box((jx, 0.0, -0.28), (0.26, 6.46, 0.36)), dark, col, 0.008))
-    parts.append(dc.part("AL_UnderStripe", dc.bm_box((7.43, 0.0, -0.47), (1.60, 4.20, 0.05)), hazard, col, 0.005))
+    parts.append(dc.part("AL_UnderStripe", dc.bm_box((7.54, 0.0, -0.47), (1.60, 4.20, 0.05)), hazard, col, 0.005))
 
     # 4. Hinge Barrels & Arms at X=0
     for idx, hy in enumerate((-2.80, -1.40, 0.0, 1.40, 2.80)):
@@ -385,8 +363,8 @@ def _build_asphalt_leaf(mats: dict[str, bpy.types.Material], col: bpy.types.Coll
         parts.append(dc.part(f"AL_ClevisEye_{s}", dc.bm_tube_ring((LEAF_CABLE_X, ay, LEAF_CABLE_Z + 0.05), 0.18, 0.11, 0.10, 14, "Y"), steel, col, 0.0))
         parts.append(dc.part(f"AL_ClevisPin_{s}", dc.bm_cylinder((LEAF_CABLE_X, ay, LEAF_CABLE_Z + 0.05), 0.065, 0.26, 10, "Y"), dark, col, 0.0))
 
-    # 6. Far-End Beveled Steel Expansion Lip
-    parts.append(dc.part("AL_FarLip", dc.bm_box((14.87, 0.0, 0.32), (0.14, 6.68, 0.08)), hazard, col, 0.006))
+    # 6. Far-End Beveled Steel Expansion Lip (max X=15.08m -> Actor X=+7.98m, crisp 4cm paired seam)
+    parts.append(dc.part("AL_FarLip", dc.bm_box((15.01, 0.0, 0.32), (0.14, 6.68, 0.08)), hazard, col, 0.006))
     return parts
 
 
@@ -440,21 +418,18 @@ def _build_wire_rope_cable(mats: dict[str, bpy.types.Material], col: bpy.types.C
 
 
 def _frame_ucx(mesh_name: str) -> list[tuple[str, tuple[float, float, float], tuple[float, float, float]]]:
-    """7-hull convex UCX strictly leaving |Y| < 3.44m, Z < 6.10m carriageway 100% open."""
+    """4-hull convex UCX strictly leaving |Y| < 3.44m, Z < 6.10m carriageway 100% open."""
     return [
         (f"UCX_{mesh_name}_01", (-7.55, 0.0, 0.0), (0.90, 8.00, 1.00)),
         (f"UCX_{mesh_name}_02", (-7.38, -3.72, 4.35), (1.22, 0.56, 7.70)),
         (f"UCX_{mesh_name}_03", (-7.38, 3.72, 4.35), (1.22, 0.56, 7.70)),
         (f"UCX_{mesh_name}_04", (-7.38, 0.0, 7.15), (1.06, 7.00, 2.00)),
-        (f"UCX_{mesh_name}_05", (7.88, 0.0, 0.0), (0.24, 8.00, 1.00)),
-        (f"UCX_{mesh_name}_06", (7.82, -3.74, 1.00), (0.38, 0.46, 1.00)),
-        (f"UCX_{mesh_name}_07", (7.82, 3.74, 1.00), (0.38, 0.46, 1.00)),
     ]
 
 
 def _leaf_ucx(mesh_name: str) -> list[tuple[str, tuple[float, float, float], tuple[float, float, float]]]:
     return [
-        (f"UCX_{mesh_name}_01", (7.43, 0.0, -0.08), (14.86, 6.72, 0.86)),
+        (f"UCX_{mesh_name}_01", (7.54, 0.0, -0.08), (15.08, 6.72, 0.86)),
     ]
 
 

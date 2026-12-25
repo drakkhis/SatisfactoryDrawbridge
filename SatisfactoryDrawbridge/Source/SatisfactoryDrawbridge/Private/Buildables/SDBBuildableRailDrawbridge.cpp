@@ -388,8 +388,13 @@ bool ASDBRailDrawbridgeHologram::TrySnapToActor(const FHitResult& hitResult)
 			const FVector OutwardDir = BestConn->GetConnectorNormal().GetSafeNormal2D();
 			if (!OutwardDir.IsNearlyZero())
 			{
+				// Snapping onto the far (+X) open track end of another Railway Drawbridge auto-defaults
+				// to 180-degree nose-to-nose 48m twin-leaf pairing with zero scrolling required.
+				const bool bSnappingToRailBridgeFarTip =
+					HitTrack->IsA<ASDBRailDrawbridgeTrack>() && (BestConn == HitTrack->GetConnection(1));
+				const int32 DefaultQuarterTurnOffset = bSnappingToRailBridgeFarTip ? 2 : 0;
 				const int32 ScrollQuarterTurns =
-					(((FMath::RoundToInt(static_cast<float>(GetScrollRotateValue()) / 90.0f)) % 4) + 4) % 4;
+					(((FMath::RoundToInt(static_cast<float>(GetScrollRotateValue()) / 90.0f) + DefaultQuarterTurnOffset) % 4) + 4) % 4;
 				const bool bFlipTowerToFarBank = (ScrollQuarterTurns == 2 || ScrollQuarterTurns == 3);
 				const FVector BridgeForward = bFlipTowerToFarBank ? -OutwardDir : OutwardDir;
 				const float FinalYaw = BridgeForward.Rotation().Yaw;

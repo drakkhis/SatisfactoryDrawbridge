@@ -172,11 +172,6 @@ def _build_frame(mats: dict[str, bpy.types.Material], col: bpy.types.Collection)
         # Portal Mode Status Signal Beacon (SOLE M_SDB_StatusBeacon user on Frame!)
         _add_portal_signal_beacon(f"Signal_{tag}", -10.30, sy * 5.05, 6.80, mats, col, parts)
 
-        # Far-Bank Concrete & Steel Seat Piers (X=+11.40..+12.00, Y=+-4.35..+-7.90)
-        parts.append(dc.part(f"FarSeat_Pier_{tag}", dc.bm_box((11.70, sy * 6.12, -0.02), (0.60, 3.55, 0.96)), concrete, col, 0.020))
-        parts.append(dc.part(f"FarSeat_Bumper_{tag}", dc.bm_box((11.70, sy * 6.90, 0.92), (0.48, 0.54, 0.88)), dark, col, 0.012))
-        parts.append(dc.part(f"FarSeat_Haz_{tag}", dc.bm_box((11.44, sy * 6.90, 0.92), (0.05, 0.44, 0.52)), hazard, col, 0.004))
-
     # 2. Overhead Monumental FICSIT Steel Portal Truss Lintel (Clear soffit Z = +11.10 m!)
     parts.append(dc.part("Lintel_BotChord", dc.bm_box((-11.00, 0.0, 11.24), (1.78, 11.20, 0.28)), steel, col, 0.010))
     parts.append(dc.part("Lintel_HazardF", dc.bm_box((-10.08, 0.0, 11.24), (0.06, 9.60, 0.24)), hazard, col, 0.004))
@@ -406,8 +401,6 @@ def main() -> int:
         ("UCX_SM_SDB_RailDrawbridge_Frame_02", (-11.00, -6.42, 7.00), (2.20, 2.85, 13.00)),
         ("UCX_SM_SDB_RailDrawbridge_Frame_03", (-11.00, +6.42, 7.00), (2.20, 2.85, 13.00)),
         ("UCX_SM_SDB_RailDrawbridge_Frame_04", (-11.00, 0.0, 12.15), (1.84, 11.40, 2.10)),
-        ("UCX_SM_SDB_RailDrawbridge_Frame_05", (11.70, -6.12, -0.02), (0.60, 3.55, 0.96)),
-        ("UCX_SM_SDB_RailDrawbridge_Frame_06", (11.70, +6.12, -0.02), (0.60, 3.55, 0.96)),
     ]
     _export_piece("SM_SDB_RailDrawbridge_Frame", _build_frame, frame_ucx, 25000)
     _export_piece("SM_SDB_RailDrawbridge_Leaf", _build_leaf, [], 25000)

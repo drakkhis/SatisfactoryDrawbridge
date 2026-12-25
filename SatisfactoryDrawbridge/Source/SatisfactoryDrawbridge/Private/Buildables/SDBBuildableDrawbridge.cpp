@@ -755,8 +755,8 @@ ASDBBuildableDrawbridgeBase::ASDBBuildableDrawbridgeBase()
 
 	mLeafDeckCollisionBox = CreateDefaultSubobject<UBoxComponent>(TEXT("DrawbridgeLeafCollision"));
 	mLeafDeckCollisionBox->SetupAttachment(mLeafPivot);
-	mLeafDeckCollisionBox->SetRelativeLocation(FVector(743.0f, 0.0f, -8.0f));
-	mLeafDeckCollisionBox->InitBoxExtent(FVector(743.0f, 336.0f, 43.0f));
+	mLeafDeckCollisionBox->SetRelativeLocation(FVector(754.0f, 0.0f, -8.0f));
+	mLeafDeckCollisionBox->InitBoxExtent(FVector(754.0f, 336.0f, 43.0f));
 	mLeafDeckCollisionBox->SetMobility(EComponentMobility::Movable);
 	mLeafDeckCollisionBox->SetHiddenInGame(true);
 	mLeafDeckCollisionBox->SetVisibility(false, false);

@@ -2,7 +2,7 @@
 
 Vanilla FICSIT-style automated **Vehicle Drawbridges** and **Railway Bascule Drawbridges** for **Satisfactory 1.2.6+** (`>=520140`) built on **Satisfactory Mod Loader (`SML ^3.12.1`)** and native `C++20` + cooked UE5 assets.
 
-> **Compatibility (`v1.0.0`):** Targets **Satisfactory 1.2.6+ (`>=520140`)** and **SML `^3.12.1`** across **Windows Client**, **Windows Dedicated Server**, and **Linux Dedicated Server** with full multiplayer replication.
+> **Compatibility (`v1.0.1`):** Targets **Satisfactory 1.2.6+ (`>=520140`)** and **SML `^3.12.1`** across **Windows Client**, **Windows Dedicated Server**, and **Linux Dedicated Server** with full multiplayer replication.
 
 ## Key Features
 
@@ -34,8 +34,8 @@ Two passive (`0 MW`) vanilla-styled hinged drawbridges built to snap flush onto 
 
 1. Install **Satisfactory 1.2.6+** with **SML `3.12.1+`**.
 2. Download from the [GitHub Releases](https://github.com/drakkhis/SatisfactoryDrawbridge/releases) page:
-   - **Windows Players (Manual Install):** Download `SatisfactoryDrawbridge-1.0.0-Windows.smod` (zip format) and extract its contents into `FactoryGame/Mods/SatisfactoryDrawbridge/` so `SatisfactoryDrawbridge.uplugin` sits directly inside that folder.
-   - **Multi-Target / Dedicated Server Hosts (`Windows` + `WindowsServer` + `LinuxServer`):** Download `SatisfactoryDrawbridge-1.0.0-ficsit-multi-target.smod` and extract the matching target subfolder (`Windows/`, `WindowsServer/`, or `LinuxServer/`) into `FactoryGame/Mods/SatisfactoryDrawbridge/`.
+   - **Windows Players (Manual Install):** Download `SatisfactoryDrawbridge-1.0.1-Windows.smod` (zip format) and extract its contents into `FactoryGame/Mods/SatisfactoryDrawbridge/` so `SatisfactoryDrawbridge.uplugin` sits directly inside that folder.
+   - **Multi-Target / Dedicated Server Hosts (`Windows` + `WindowsServer` + `LinuxServer`):** Download `SatisfactoryDrawbridge-1.0.1-ficsit-multi-target.smod` and extract the matching target subfolder (`Windows/`, `WindowsServer/`, or `LinuxServer/`) into `FactoryGame/Mods/SatisfactoryDrawbridge/`.
 
 *(ficsit.app / Satisfactory Mod Manager release will follow once SMR uploads reopen.)*
 

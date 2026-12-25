@@ -1,8 +1,8 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.0.0",
-	"SemVersion": "1.0.0",
+	"VersionName": "1.0.1",
+	"SemVersion": "1.0.1",
 	"GameVersion": ">=520140",
 	"FriendlyName": "Automated Drawbridges",
 	"Description": "Vanilla FICSIT-style automated 8m x 16m Vehicle Drawbridges (FICSIT Steel & Asphalt Road) and 16m x 24m Railway Bascule Drawbridge with synchronized 32m/48m twin-leaf crossings, built-in Vehicle Paths & Monorail Track, overhead motorized wire-rope hoists, Customizer support, and AWESOME Shop unlocks.",
